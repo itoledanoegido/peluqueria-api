@@ -1,7 +1,7 @@
 services:
   - type: web
     name: peluqueria-api
-    runtime: php        # <-- ¡LA LÍNEA MÁGICA!
+    runtime: php@8.3
     plan: free
     region: frankfurt
     buildCommand: "composer install --no-dev --optimize-autoloader"
